@@ -20,24 +20,24 @@ body{
     font-family: var(--font);
   line-height: 1.6;
   color: var(--dark);
-  background: var(--secondary);
+}
+.bg{
+    background-color:#f3f4f6;
 }
 a {
   text-decoration: none;
   color: inherit;
 }
-.nav-container {
+#nav-container{
      position: sticky;
      top: 0;
-     background: var(--light);
      display: flex;
      align-items: center;
      justify-content: space-between;
-     padding: 1rem 2rem;
-     box-shadow: rgba(0,0,0,0.1) 0 2px 4px;
-     z-index: 100;
+       
 }
 .logo {
+  padding-left: 40px ;
   font-size: 1.5rem;
   font-weight: 700;
   color: var(--primary);
@@ -54,6 +54,8 @@ nav a:hover {
   color: var(--primary);
 }  
   
+
+
 img{ 
 
     width: 100px;
@@ -102,16 +104,16 @@ h3{
         border-radius: 80%;
     }
 }
+#home{
+     background-image: url('Title\ bg.jpg');
+     background-size: cover;
+     background-position: 100px;
+     padding-left: 120px;
+     padding-top: 30px;
+     padding-bottom: 30px;
+}
 #Craze{
     font-size: 60px;
-}
-header{
-    background-image: url('Title\ bg.jpg');
-    background-size: cover;
-    background-position: 100px;
-    padding-left: 120px;
-    padding-top: 30px;
-    padding-bottom: 30px;
 }
 #para1{
     font-size: 18px;
